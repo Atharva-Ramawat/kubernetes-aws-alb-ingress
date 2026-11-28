@@ -1,4 +1,4 @@
-# Kubernetes AWS ALB Ingress - 2048 Game Deployment
+## Kubernetes AWS ALB Ingress - 2048 Game Deployment
 
 A cloud-native DevOps project demonstrating how to deploy containerized applications on **Amazon Elastic Kubernetes Service (EKS)** and expose them externally using the **AWS Load Balancer Controller** and Kubernetes **Ingress** resources with `target-type: ip`.
 
