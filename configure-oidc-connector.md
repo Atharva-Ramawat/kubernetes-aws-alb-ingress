@@ -8,5 +8,5 @@ Check if there is an IAM OIDC provider configured already
 
 aws iam list-open-id-connect-providers | grep $oidc_id | cut -d "/" -f4
 
-If not run the below command
+If not, run the below command
 eksctl utils associate-iam-oidc-provider --cluster $cluster_name --approve
